@@ -1,0 +1,15 @@
+Automated Test File,Automated Test,Manual Modules Covered,Notes
+test_01_public_pages.py,test_public_routes_load_without_error,"Global/Header, Home, Research, Pricing, About, Poseidon, Privacy, Terms","Direct route load, error, and horizontal overflow checks"
+test_01_public_pages.py,test_superj_landing_loads,Super J Landing Page,Validates SuperJ landing route
+test_01_public_pages.py,test_home_refresh_back_forward,"Global Header & Navigation, Cross Browser","Refresh, browser back/forward stability"
+test_02_navigation_and_footer.py,test_home_navigation_links_or_routes,Global Header & Navigation,Navigation link click or route fallback
+test_02_navigation_and_footer.py,test_footer_visible_and_core_links,Common Footer and Final CTA,Footer bottom section
+test_02_navigation_and_footer.py,test_footer_product_modals_do_not_break_page,Footer product modals,Hercules AI/Humans/Forms modal open-close
+test_03_research_pricing.py,test_research_case_studies_open_or_route_validates,Research Page,Case study links/cards
+test_03_research_pricing.py,test_pricing_page_cards_and_upgrade_modal,Pricing Page,Plan card modal
+test_04_about_poseidon_superj.py,test_about_page_and_linkedin_popup_if_available,About Us Page,Team / LinkedIn popup if available
+test_04_about_poseidon_superj.py,test_poseidon_core_actions,Poseidon Page,"Learn More, Explore Hercules, Explore SuperJ"
+test_04_about_poseidon_superj.py,test_superj_*,Super J Popup Sheets,"Login, Download, Info popup open-close"
+test_05_auth_optional.py,test_*,Hercules Login/Signup,Optional because credentials/OTP are environment-dependent
+test_06_generated_from_spreadsheet.py,test_representative_spreadsheet_modules_load,All spreadsheet modules,Data-driven representative module load based on spreadsheet
+test_99_recorded_flow_reference.py,test_full_recorded_flow_reference,All recorded 187 steps,Optional full recorder replay

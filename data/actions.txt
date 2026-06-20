@@ -1,0 +1,867 @@
+V Web Recorder — Action Log
+========================================================================
+Project   : hercules.works
+Start URL : https://hercules.works/
+Generated : 2026-06-20 18:29:26
+Steps     : 187
+========================================================================
+
+Step 1   |  NAVIGATE
+        target  = https://hercules.works/
+
+Step 2   |  CLICK
+        locator = page.locator('#main-content').get_by_text('Home')
+
+Step 3   |  CLICK
+        locator = page.get_by_role('button', name='Sign Up')
+
+Step 4   |  CLICK
+        locator = page.get_by_role('textbox', name='Enter your email')
+
+Step 5   |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter your email')
+        value   = 'sumanth.uppalapati966@gmail.com'
+
+Step 6   |  CLICK
+        locator = page.get_by_role('textbox', name='Enter your password')
+
+Step 7   |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'CapsLock'
+
+Step 8   |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'S'
+
+Step 9   |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'CapsLock'
+
+Step 10  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter your password')
+
+Step 11  |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'CapsLock'
+
+Step 12  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'P'
+
+Step 13  |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'CapsLock'
+
+Step 14  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter your password')
+        value   = 'Password@12'
+
+Step 15  |  CLICK
+        locator = page.get_by_role('textbox', name='Confirm password')
+
+Step 16  |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Confirm password')
+        value   = 'CapsLock'
+
+Step 17  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Confirm password')
+        value   = 'P'
+
+Step 18  |  KEY_PRESS
+        locator = page.get_by_role('textbox', name='Confirm password')
+        value   = 'CapsLock'
+
+Step 19  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Confirm password')
+        value   = 'Password@12'
+
+Step 20  |  CHECK
+        locator = page.get_by_label('', exact=True)
+
+Step 21  |  CLICK
+        locator = page.get_by_role('button', name='Sign Up')
+
+Step 22  |  CLICK
+        locator = page.get_by_role('textbox', name='Enter 6-digit OTP')
+
+Step 23  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Enter 6-digit OTP')
+        value   = '758394'
+
+Step 24  |  CLICK
+        locator = page.get_by_role('button', name='Verify OTP')
+
+Step 25  |  CLICK
+        locator = page.get_by_role('textbox', name='Full name')
+
+Step 26  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Full name')
+        value   = 'sumanth'
+
+Step 27  |  CLICK
+        locator = page.get_by_role('button', name='Next right arrow')
+
+Step 28  |  CLICK
+        locator = page.get_by_role('button', name='Others Others')
+
+Step 29  |  CLICK
+        locator = page.get_by_role('button', name='Product Development Product')
+
+Step 30  |  CLICK
+        locator = page.get_by_text('Quick insights on which')
+
+Step 31  |  NAVIGATE
+        target  = https://hercules.works/ai/chat/2f982ff3-0d29-4aa1-9f7a-60a0a089ca0c
+
+Step 32  |  CLICK
+        locator = page.get_by_role('textbox', name='Type your answer')
+
+Step 33  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Type your answer')
+        value   = 'test_data'
+
+Step 34  |  CLICK
+        locator = page.locator('.-rotate-90')
+
+Step 35  |  CLICK
+        locator = page.get_by_role('button', name='3 designs')
+
+Step 36  |  CLICK
+        locator = page.get_by_role('button', name='Purchase intent driven by the')
+
+Step 37  |  CLICK
+        locator = page.get_by_role('textbox', name='Type your answer')
+
+Step 38  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Type your answer')
+        value   = 'test_data'
+
+Step 39  |  CLICK
+        locator = page.locator('.-rotate-90 > path')
+
+Step 40  |  CLICK
+        locator = page.get_by_role('button', name='Short-term (1-2 weeks)')
+
+Step 41  |  CLICK
+        locator = page.get_by_role('textbox', name='Ask Hercules a question')
+
+Step 42  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Ask Hercules a question')
+
+Step 43  |  CLICK
+        locator = page.get_by_role('button', name='retry-icon').nth(1)
+
+Step 44  |  CLICK
+        locator = page.get_by_role('button', name='retry-icon').first
+
+Step 45  |  CLICK
+        locator = page.get_by_role('textbox', name='Type your answer')
+
+Step 46  |  TEXT_INPUT
+        locator = page.get_by_role('textbox', name='Type your answer')
+        value   = 'milk'
+
+Step 47  |  CLICK
+        locator = page.locator('.w-\\[24px\\]')
+
+Step 48  |  CLICK
+        locator = page.get_by_role('button', name='or more variants')
+
+Step 49  |  CLICK
+        locator = page.get_by_role('button', name='Shelf stand-out and visibility')
+
+Step 50  |  CLICK
+        locator = page.get_by_role('button', name='Gen Z / College students')
+
+Step 51  |  CLICK
+        locator = page.get_by_role('button', name='Choose the final design for')
+
+Step 52  |  CLICK
+        locator = page.get_by_role('button', name='Looks great, build the brief')
+
+Step 53  |  CLICK
+        locator = page.get_by_role('button', name='See why').nth(1)
+
+Step 54  |  CLICK
+        locator = page.locator('.flex.justify-between > button')
+
+Step 55  |  CLICK
+        locator = page.get_by_role('button', name='Share brief')
+
+Step 56  |  CLICK
+        locator = page.get_by_role('button', name='Copy link')
+
+Step 57  |  CLICK
+        locator = page.get_by_role('button', name='Copy brief')
+
+Step 58  |  CLICK
+        locator = page.locator('.flex-shrink-0.md\\:mt-0.mt-\\[5px\\]')
+
+Step 59  |  CLICK
+        locator = page.locator('div').filter(has_text=re.compile('^Hercules AI$')).nth(4)
+
+Step 60  |  CLICK
+        locator = page.locator('.leftbar > .flex.relative')
+
+Step 61  |  CLICK
+        locator = page.get_by_text('Research', exact=True)
+
+Step 62  |  CLICK
+        locator = page.get_by_role('heading', name='Meet the teams who predict')
+
+Step 63  |  CLICK
+        locator = page.get_by_role('button', name='Try Hercules Now')
+
+Step 64  |  CLICK
+        locator = page.get_by_text('Research', exact=True)
+
+Step 65  |  CLICK
+        locator = page.locator('div').filter(has_text=re.compile('^From Dairy Giant to Wellness Player: Charting a New Category EntryRead story$')).nth(1)
+
+Step 66  |  CLICK
+        locator = page.get_by_role('button', name='Next ICICI')
+
+Step 67  |  CLICK
+        locator = page.locator('.absolute')
+
+Step 68  |  CLICK
+        locator = page.get_by_role('button', name='Previous Amul')
+
+Step 69  |  CLICK
+        locator = page.get_by_text('Customers/Amul')
+
+Step 70  |  CLICK
+        locator = page.get_by_text('28M')
+
+Step 71  |  CLICK
+        locator = page.get_by_text('5B')
+
+Step 72  |  CLICK
+        locator = page.get_by_text('Teams that use Hercules test')
+
+Step 73  |  CLICK
+        locator = page.locator('div').filter(has_text=re.compile("^Before the Launch: Testing a Life Insurer's Health App ConceptRead story$")).nth(1)
+
+Step 74  |  CLICK
+        locator = page.get_by_role('button', name='Customers')
+
+Step 75  |  CLICK
+        locator = page.get_by_role('list').get_by_role('link', name='Pricing')
+
+Step 76  |  CLICK
+        locator = page.get_by_text('300', exact=True)
+
+Step 77  |  CLICK
+        locator = page.get_by_text('0', exact=True)
+
+Step 78  |  CLICK
+        locator = page.get_by_role('img', name='blue info icon')
+
+Step 79  |  CLICK
+        locator = page.get_by_text('320 Monthly Credits100').first
+
+Step 80  |  CLICK
+        locator = page.get_by_role('button', name='Upgrade to Starter Monthly')
+
+Step 81  |  CLICK
+        locator = page.locator('#pricing-modal-root').get_by_text('Everything in Free, Plus')
+
+Step 82  |  CLICK
+        locator = page.get_by_role('img', name='payment-info')
+
+Step 83  |  CLICK
+        locator = page.get_by_role('img', name='payment-info')
+
+Step 84  |  CLICK
+        locator = page.get_by_role('button', name='close')
+
+Step 85  |  CLICK
+        locator = page.get_by_role('button', name='Current Plan')
+
+Step 86  |  CLICK
+        locator = page.get_by_role('button').filter(has_text=re.compile('^$'))
+
+Step 87  |  CLICK
+        locator = page.get_by_role('button', name='Contact Sales')
+
+Step 88  |  CLICK
+        locator = page.get_by_role('img', name='copy')
+
+Step 89  |  CLICK
+        locator = page.get_by_role('button', name='Close')
+
+Step 90  |  CLICK
+        locator = page.get_by_role('img', name='cross icon')
+
+Step 91  |  CLICK
+        locator = page.get_by_role('list').get_by_text('About Us')
+
+Step 92  |  CLICK
+        locator = page.get_by_role('img', name='About us background')
+
+Step 93  |  CLICK
+        locator = page.get_by_role('img', name='Unilever Logo')
+
+Step 94  |  CLICK
+        locator = page.get_by_role('img', name='Kantar Logo')
+
+Step 95  |  CLICK
+        locator = page.locator('#main-content').get_by_text('Home')
+
+Step 96  |  CLICK
+        locator = page.get_by_text('About Us')
+
+Step 97  |  CLICK
+        locator = page.get_by_role('list').get_by_role('link', name='Super J')
+
+Step 98  |  CLICK
+        locator = page.get_by_role('button', name='Log in')
+
+Step 99  |  CLICK
+        locator = page.get_by_text('Enter your phone number to')
+
+Step 100 |  CLICK
+        locator = page.get_by_role('button', name='close login superj')
+
+Step 101 |  CLICK
+        locator = page.get_by_role('button', name='Download the App arrow icon')
+
+Step 102 |  CLICK
+        locator = page.get_by_role('button', name='scanner close')
+
+Step 103 |  NAVIGATE
+        target  = https://superj.app/Welcome
+
+Step 104 |  CLICK
+        locator = page.get_by_text('SuperJ', exact=True)
+
+Step 105 |  CLICK
+        locator = page.locator('div').filter(has_text=re.compile('^Answer Surveys Earn Rewards$'))
+
+Step 106 |  CLICK
+        locator = page.get_by_role('button', name='close login superj')
+
+Step 107 |  NAVIGATE
+        target  = https://hercules.works/about
+
+Step 108 |  CLICK
+        locator = page.get_by_role('link', name='Poseidon', exact=True)
+
+Step 109 |  CLICK
+        locator = page.get_by_role('button', name='Learn More ↓')
+
+Step 110 |  CLICK
+        locator = page.get_by_role('button', name='Experience in Hercules ↓')
+
+Step 111 |  CLICK
+        locator = page.get_by_role('link', name='Poseidon', exact=True)
+
+Step 112 |  CLICK
+        locator = page.get_by_role('button', name='Explore Hercules')
+
+Step 113 |  CLICK
+        locator = page.get_by_role('link', name='Poseidon', exact=True)
+
+Step 114 |  CLICK
+        locator = page.get_by_role('button', name='Explore SuperJ')
+
+Step 115 |  CLICK
+        locator = page.get_by_text('Privacy Policy')
+
+Step 116 |  NAVIGATE
+        target  = https://hercules.works/poseidon
+
+Step 117 |  CLICK
+        locator = page.get_by_text('A Jupiter Meta Company').nth(1)
+
+Step 118 |  CLICK
+        locator = page.get_by_role('button', name='Hercules AI')
+
+Step 119 |  CLICK
+        locator = page.get_by_role('button', name='Close')
+
+Step 120 |  CLICK
+        locator = page.get_by_role('button', name='Hercules Humans')
+
+Step 121 |  CLICK
+        locator = page.get_by_text('Hercules HumansHercules Human')
+
+Step 122 |  CLICK
+        locator = page.get_by_role('button', name='Close')
+
+Step 123 |  CLICK
+        locator = page.get_by_role('button', name='Hercules Forms')
+
+Step 124 |  CLICK
+        locator = page.get_by_role('button', name='Close')
+
+Step 125 |  CLICK
+        locator = page.get_by_role('link', name='Research', exact=True)
+
+Step 126 |  CLICK
+        locator = page.get_by_role('link', name='Pricing').nth(2)
+
+Step 127 |  CLICK
+        locator = page.locator('.absolute.top-4')
+
+Step 128 |  CLICK
+        locator = page.get_by_role('link', name='About Us')
+
+Step 129 |  NAVIGATE
+        target  = https://superj.app/Welcome
+
+Step 130 |  CLICK
+        locator = page.locator('#main-content').get_by_role('link', name='Privacy Policy')
+
+Step 131 |  CLICK
+        locator = page.get_by_role('link', name='Terms & Conditions')
+
+Step 132 |  CLICK
+        locator = page7.get_by_text('AboutTech')
+
+Step 133 |  CLICK
+        locator = page7.get_by_role('link', name='FAQ')
+
+Step 134 |  CLICK
+        locator = page7.get_by_role('button', name="WHAT IS JMDT'S L3 DAG")
+
+Step 135 |  CLICK
+        locator = page7.get_by_role('button', name='SEE ALL')
+
+Step 136 |  CLICK
+        locator = page7.get_by_role('button', name="WHAT IS 'ON-DEVICE AI' IN THE")
+
+Step 137 |  CLICK
+        locator = page7.get_by_role('button', name="WHAT IS 'ON-DEVICE AI' IN THE")
+
+Step 138 |  CLICK
+        locator = page8.get_by_role('button', name='All dropdown arrow')
+
+Step 139 |  CLICK
+        locator = page8.get_by_text('Live')
+
+Step 140 |  CLICK
+        locator = page8.get_by_role('button', name='Newest First dropdown arrow')
+
+Step 141 |  CLICK
+        locator = page8.get_by_role('listitem').filter(has_text='Newest First')
+
+Step 142 |  CLICK
+        locator = page8.get_by_role('button', name='Live dropdown arrow')
+
+Step 143 |  CLICK
+        locator = page8.get_by_text('All', exact=True)
+
+Step 144 |  CLICK
+        locator = page8.get_by_text("I'm excited to help you")
+
+Step 145 |  CLICK
+        locator = page8.get_by_role('button').nth(4)
+
+Step 146 |  CLICK
+        locator = page8.get_by_role('button').nth(3)
+
+Step 147 |  CLICK
+        locator = page8.get_by_role('button').nth(4)
+
+Step 148 |  CLICK
+        locator = page8.get_by_role('button', name='View').nth(5)
+
+Step 149 |  CLICK
+        locator = page8.get_by_role('button', name='View Template')
+
+Step 150 |  CLICK
+        locator = page8.get_by_text('View access only. you cannot')
+
+Step 151 |  CLICK
+        locator = page8.locator('.flex-shrink-0.md\\:mt-0.mt-\\[5px\\]')
+
+Step 152 |  CLICK
+        locator = page8.locator('.flex.justify-center.min-h-0.w-\\[96\\%\\]')
+
+Step 153 |  CLICK
+        locator = page8.locator('div').filter(has_text=re.compile('^Upgrade$')).nth(1)
+
+Step 154 |  CLICK
+        locator = page8.get_by_role('img', name='cross icon')
+
+Step 155 |  CLICK
+        locator = page9.get_by_role('button', name='work card Saved Audiences')
+
+Step 156 |  CLICK
+        locator = page9.get_by_text('View All').nth(1)
+
+Step 157 |  CLICK
+        locator = page9.locator('div').filter(has_text=re.compile('^View All$'))
+
+Step 158 |  CLICK
+        locator = page9.get_by_text('Ssumanth')
+
+Step 159 |  CLICK
+        locator = page9.get_by_text('Get Help')
+
+Step 160 |  CLICK
+        locator = page9.get_by_role('button', name='Get Help')
+
+Step 161 |  CLICK
+        locator = page9.get_by_text('Ssumanth')
+
+Step 162 |  CLICK
+        locator = page9.get_by_text('Learn More')
+
+Step 163 |  CLICK
+        locator = page9.get_by_text('Ssumanth')
+
+Step 164 |  CLICK
+        locator = page9.get_by_text('Upgrade plan')
+
+Step 165 |  CLICK
+        locator = page9.get_by_role('img', name='cross icon')
+
+Step 166 |  CLICK
+        locator = page9.get_by_text('Ssumanth')
+
+Step 167 |  CLICK
+        locator = page9.get_by_text('Settings', exact=True)
+
+Step 168 |  CLICK
+        locator = page9.get_by_role('button', name='Account')
+
+Step 169 |  CLICK
+        locator = page9.get_by_role('button', name='General')
+
+Step 170 |  CLICK
+        locator = page9.locator('.relative.min-w-8')
+
+Step 171 |  CLICK
+        locator = page9.get_by_role('button', name='Account')
+
+Step 172 |  CLICK
+        locator = page9.get_by_role('button', name='Logout')
+
+Step 173 |  CLICK
+        locator = page9.get_by_role('dialog').get_by_role('button', name='Logout')
+
+Step 174 |  CLICK
+        locator = page9.get_by_role('button', name='Log In')
+
+Step 175 |  CLICK
+        locator = page9.get_by_role('textbox', name='Enter your email')
+
+Step 176 |  CLICK
+        locator = page9.get_by_role('textbox', name='Enter your password')
+
+Step 177 |  CLICK
+        locator = page9.get_by_role('textbox', name='Enter your email')
+
+Step 178 |  TEXT_INPUT
+        locator = page9.get_by_role('textbox', name='Enter your email')
+        value   = 'sumanth.uppalapati966@gmail.com'
+
+Step 179 |  KEY_PRESS
+        locator = page9.get_by_role('textbox', name='Enter your email')
+        value   = 'CapsLock'
+
+Step 180 |  CLICK
+        locator = page9.get_by_role('textbox', name='Enter your password')
+
+Step 181 |  TEXT_INPUT
+        locator = page9.get_by_role('textbox', name='Enter your password')
+        value   = 'P'
+
+Step 182 |  KEY_PRESS
+        locator = page9.get_by_role('textbox', name='Enter your password')
+        value   = 'CapsLock'
+
+Step 183 |  TEXT_INPUT
+        locator = page9.get_by_role('textbox', name='Enter your password')
+        value   = 'Password@123'
+
+Step 184 |  CLICK
+        locator = page9.get_by_role('button').filter(has_text=re.compile('^$'))
+
+Step 185 |  CLICK
+        locator = page9.get_by_role('button', name='Log In')
+
+Step 186 |  CLICK
+        locator = page9.locator('.h-\\[35\\%\\]')
+
+Step 187 |  CLICK
+        locator = page9.get_by_text('Invalid email or password')
+
+========================================================================
+Unique Locators
+========================================================================
+1. page.locator('#main-content').get_by_text('Home')
+   used in step(s): 2, 95
+2. page.get_by_role('button', name='Sign Up')
+   used in step(s): 3, 21
+3. page.get_by_role('textbox', name='Enter your email')
+   used in step(s): 4, 5
+4. page.get_by_role('textbox', name='Enter your password')
+   used in step(s): 6, 7, 8, 9, 10, 11, 12, 13, 14
+5. page.get_by_role('textbox', name='Confirm password')
+   used in step(s): 15, 16, 17, 18, 19
+6. page.get_by_label('', exact=True)
+   used in step(s): 20
+7. page.get_by_role('textbox', name='Enter 6-digit OTP')
+   used in step(s): 22, 23
+8. page.get_by_role('button', name='Verify OTP')
+   used in step(s): 24
+9. page.get_by_role('textbox', name='Full name')
+   used in step(s): 25, 26
+10. page.get_by_role('button', name='Next right arrow')
+   used in step(s): 27
+11. page.get_by_role('button', name='Others Others')
+   used in step(s): 28
+12. page.get_by_role('button', name='Product Development Product')
+   used in step(s): 29
+13. page.get_by_text('Quick insights on which')
+   used in step(s): 30
+14. page.get_by_role('textbox', name='Type your answer')
+   used in step(s): 32, 33, 37, 38, 45, 46
+15. page.locator('.-rotate-90')
+   used in step(s): 34
+16. page.get_by_role('button', name='3 designs')
+   used in step(s): 35
+17. page.get_by_role('button', name='Purchase intent driven by the')
+   used in step(s): 36
+18. page.locator('.-rotate-90 > path')
+   used in step(s): 39
+19. page.get_by_role('button', name='Short-term (1-2 weeks)')
+   used in step(s): 40
+20. page.get_by_role('textbox', name='Ask Hercules a question')
+   used in step(s): 41, 42
+21. page.get_by_role('button', name='retry-icon').nth(1)
+   used in step(s): 43
+22. page.get_by_role('button', name='retry-icon').first
+   used in step(s): 44
+23. page.locator('.w-\\[24px\\]')
+   used in step(s): 47
+24. page.get_by_role('button', name='or more variants')
+   used in step(s): 48
+25. page.get_by_role('button', name='Shelf stand-out and visibility')
+   used in step(s): 49
+26. page.get_by_role('button', name='Gen Z / College students')
+   used in step(s): 50
+27. page.get_by_role('button', name='Choose the final design for')
+   used in step(s): 51
+28. page.get_by_role('button', name='Looks great, build the brief')
+   used in step(s): 52
+29. page.get_by_role('button', name='See why').nth(1)
+   used in step(s): 53
+30. page.locator('.flex.justify-between > button')
+   used in step(s): 54
+31. page.get_by_role('button', name='Share brief')
+   used in step(s): 55
+32. page.get_by_role('button', name='Copy link')
+   used in step(s): 56
+33. page.get_by_role('button', name='Copy brief')
+   used in step(s): 57
+34. page.locator('.flex-shrink-0.md\\:mt-0.mt-\\[5px\\]')
+   used in step(s): 58
+35. page.locator('div').filter(has_text=re.compile('^Hercules AI$')).nth(4)
+   used in step(s): 59
+36. page.locator('.leftbar > .flex.relative')
+   used in step(s): 60
+37. page.get_by_text('Research', exact=True)
+   used in step(s): 61, 64
+38. page.get_by_role('heading', name='Meet the teams who predict')
+   used in step(s): 62
+39. page.get_by_role('button', name='Try Hercules Now')
+   used in step(s): 63
+40. page.locator('div').filter(has_text=re.compile('^From Dairy Giant to Wellness Player: Charting a New Category EntryRead story$')).nth(1)
+   used in step(s): 65
+41. page.get_by_role('button', name='Next ICICI')
+   used in step(s): 66
+42. page.locator('.absolute')
+   used in step(s): 67
+43. page.get_by_role('button', name='Previous Amul')
+   used in step(s): 68
+44. page.get_by_text('Customers/Amul')
+   used in step(s): 69
+45. page.get_by_text('28M')
+   used in step(s): 70
+46. page.get_by_text('5B')
+   used in step(s): 71
+47. page.get_by_text('Teams that use Hercules test')
+   used in step(s): 72
+48. page.locator('div').filter(has_text=re.compile("^Before the Launch: Testing a Life Insurer's Health App ConceptRead story$")).nth(1)
+   used in step(s): 73
+49. page.get_by_role('button', name='Customers')
+   used in step(s): 74
+50. page.get_by_role('list').get_by_role('link', name='Pricing')
+   used in step(s): 75
+51. page.get_by_text('300', exact=True)
+   used in step(s): 76
+52. page.get_by_text('0', exact=True)
+   used in step(s): 77
+53. page.get_by_role('img', name='blue info icon')
+   used in step(s): 78
+54. page.get_by_text('320 Monthly Credits100').first
+   used in step(s): 79
+55. page.get_by_role('button', name='Upgrade to Starter Monthly')
+   used in step(s): 80
+56. page.locator('#pricing-modal-root').get_by_text('Everything in Free, Plus')
+   used in step(s): 81
+57. page.get_by_role('img', name='payment-info')
+   used in step(s): 82, 83
+58. page.get_by_role('button', name='close')
+   used in step(s): 84
+59. page.get_by_role('button', name='Current Plan')
+   used in step(s): 85
+60. page.get_by_role('button').filter(has_text=re.compile('^$'))
+   used in step(s): 86
+61. page.get_by_role('button', name='Contact Sales')
+   used in step(s): 87
+62. page.get_by_role('img', name='copy')
+   used in step(s): 88
+63. page.get_by_role('button', name='Close')
+   used in step(s): 89, 119, 122, 124
+64. page.get_by_role('img', name='cross icon')
+   used in step(s): 90
+65. page.get_by_role('list').get_by_text('About Us')
+   used in step(s): 91
+66. page.get_by_role('img', name='About us background')
+   used in step(s): 92
+67. page.get_by_role('img', name='Unilever Logo')
+   used in step(s): 93
+68. page.get_by_role('img', name='Kantar Logo')
+   used in step(s): 94
+69. page.get_by_text('About Us')
+   used in step(s): 96
+70. page.get_by_role('list').get_by_role('link', name='Super J')
+   used in step(s): 97
+71. page.get_by_role('button', name='Log in')
+   used in step(s): 98
+72. page.get_by_text('Enter your phone number to')
+   used in step(s): 99
+73. page.get_by_role('button', name='close login superj')
+   used in step(s): 100, 106
+74. page.get_by_role('button', name='Download the App arrow icon')
+   used in step(s): 101
+75. page.get_by_role('button', name='scanner close')
+   used in step(s): 102
+76. page.get_by_text('SuperJ', exact=True)
+   used in step(s): 104
+77. page.locator('div').filter(has_text=re.compile('^Answer Surveys Earn Rewards$'))
+   used in step(s): 105
+78. page.get_by_role('link', name='Poseidon', exact=True)
+   used in step(s): 108, 111, 113
+79. page.get_by_role('button', name='Learn More ↓')
+   used in step(s): 109
+80. page.get_by_role('button', name='Experience in Hercules ↓')
+   used in step(s): 110
+81. page.get_by_role('button', name='Explore Hercules')
+   used in step(s): 112
+82. page.get_by_role('button', name='Explore SuperJ')
+   used in step(s): 114
+83. page.get_by_text('Privacy Policy')
+   used in step(s): 115
+84. page.get_by_text('A Jupiter Meta Company').nth(1)
+   used in step(s): 117
+85. page.get_by_role('button', name='Hercules AI')
+   used in step(s): 118
+86. page.get_by_role('button', name='Hercules Humans')
+   used in step(s): 120
+87. page.get_by_text('Hercules HumansHercules Human')
+   used in step(s): 121
+88. page.get_by_role('button', name='Hercules Forms')
+   used in step(s): 123
+89. page.get_by_role('link', name='Research', exact=True)
+   used in step(s): 125
+90. page.get_by_role('link', name='Pricing').nth(2)
+   used in step(s): 126
+91. page.locator('.absolute.top-4')
+   used in step(s): 127
+92. page.get_by_role('link', name='About Us')
+   used in step(s): 128
+93. page.locator('#main-content').get_by_role('link', name='Privacy Policy')
+   used in step(s): 130
+94. page.get_by_role('link', name='Terms & Conditions')
+   used in step(s): 131
+95. page7.get_by_text('AboutTech')
+   used in step(s): 132
+96. page7.get_by_role('link', name='FAQ')
+   used in step(s): 133
+97. page7.get_by_role('button', name="WHAT IS JMDT'S L3 DAG")
+   used in step(s): 134
+98. page7.get_by_role('button', name='SEE ALL')
+   used in step(s): 135
+99. page7.get_by_role('button', name="WHAT IS 'ON-DEVICE AI' IN THE")
+   used in step(s): 136, 137
+100. page8.get_by_role('button', name='All dropdown arrow')
+   used in step(s): 138
+101. page8.get_by_text('Live')
+   used in step(s): 139
+102. page8.get_by_role('button', name='Newest First dropdown arrow')
+   used in step(s): 140
+103. page8.get_by_role('listitem').filter(has_text='Newest First')
+   used in step(s): 141
+104. page8.get_by_role('button', name='Live dropdown arrow')
+   used in step(s): 142
+105. page8.get_by_text('All', exact=True)
+   used in step(s): 143
+106. page8.get_by_text("I'm excited to help you")
+   used in step(s): 144
+107. page8.get_by_role('button').nth(4)
+   used in step(s): 145, 147
+108. page8.get_by_role('button').nth(3)
+   used in step(s): 146
+109. page8.get_by_role('button', name='View').nth(5)
+   used in step(s): 148
+110. page8.get_by_role('button', name='View Template')
+   used in step(s): 149
+111. page8.get_by_text('View access only. you cannot')
+   used in step(s): 150
+112. page8.locator('.flex-shrink-0.md\\:mt-0.mt-\\[5px\\]')
+   used in step(s): 151
+113. page8.locator('.flex.justify-center.min-h-0.w-\\[96\\%\\]')
+   used in step(s): 152
+114. page8.locator('div').filter(has_text=re.compile('^Upgrade$')).nth(1)
+   used in step(s): 153
+115. page8.get_by_role('img', name='cross icon')
+   used in step(s): 154
+116. page9.get_by_role('button', name='work card Saved Audiences')
+   used in step(s): 155
+117. page9.get_by_text('View All').nth(1)
+   used in step(s): 156
+118. page9.locator('div').filter(has_text=re.compile('^View All$'))
+   used in step(s): 157
+119. page9.get_by_text('Ssumanth')
+   used in step(s): 158, 161, 163, 166
+120. page9.get_by_text('Get Help')
+   used in step(s): 159
+121. page9.get_by_role('button', name='Get Help')
+   used in step(s): 160
+122. page9.get_by_text('Learn More')
+   used in step(s): 162
+123. page9.get_by_text('Upgrade plan')
+   used in step(s): 164
+124. page9.get_by_role('img', name='cross icon')
+   used in step(s): 165
+125. page9.get_by_text('Settings', exact=True)
+   used in step(s): 167
+126. page9.get_by_role('button', name='Account')
+   used in step(s): 168, 171
+127. page9.get_by_role('button', name='General')
+   used in step(s): 169
+128. page9.locator('.relative.min-w-8')
+   used in step(s): 170
+129. page9.get_by_role('button', name='Logout')
+   used in step(s): 172
+130. page9.get_by_role('dialog').get_by_role('button', name='Logout')
+   used in step(s): 173
+131. page9.get_by_role('button', name='Log In')
+   used in step(s): 174, 185
+132. page9.get_by_role('textbox', name='Enter your email')
+   used in step(s): 175, 177, 178, 179
+133. page9.get_by_role('textbox', name='Enter your password')
+   used in step(s): 176, 180, 181, 182, 183
+134. page9.get_by_role('button').filter(has_text=re.compile('^$'))
+   used in step(s): 184
+135. page9.locator('.h-\\[35\\%\\]')
+   used in step(s): 186
+136. page9.get_by_text('Invalid email or password')
+   used in step(s): 187
+========================================================================

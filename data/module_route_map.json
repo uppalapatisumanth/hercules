@@ -1,0 +1,22 @@
+{
+  "Global Header & Navigation": "/",
+  "Home Page - Hero": "/",
+  "Home Page - Prediction Engine": "/",
+  "Home Page - Interactive Carousel": "/",
+  "Home Page - Customer Logos": "/",
+  "Home Page - Feature Cards": "/",
+  "Home Page - Enterprise Intelligence": "/",
+  "Common Footer and Final CTA": "/",
+  "Research Page": "/research",
+  "Pricing Page": "/pricing",
+  "About Us Page": "/about",
+  "Poseidon Page": "/poseidon",
+  "Hercules Login Page": "/login",
+  "Hercules Signup Page": "/signup",
+  "Super J Landing Page": "https://superj.app/Welcome",
+  "Super J Login / Start Popup": "https://superj.app/Welcome",
+  "Super J Download App Popup": "https://superj.app/Welcome",
+  "Super J Learn More Info Popup": "https://superj.app/Welcome",
+  "External Navigation and Return Flow": "/about",
+  "Cross Browser, Security, and Regression": "/"
+}

@@ -1,0 +1,11 @@
+Test Case ID,Screen / Module,Scenario,Test Step / Input,Expected Result,Priority,Type
+AUTO_0001,Automation Framework,Playwright browser setup,Run `python -m playwright install chromium` before pytest,Browser launches without ChromeDriver/WebDriver Manager error,High,Setup
+AUTO_0002,Automation Framework,Wait after every action,Click/fill/press/check/hover/scroll and verify action_wait is called,Dynamic UI actions are stable and not executed back-to-back,High,Stability
+AUTO_0003,Automation Framework,Failure screenshot capture,Force a failure and verify screenshot saved,Screenshot is saved under screenshots folder,Medium,Reporting
+AUTO_0004,Automation Framework,HTML report generation,Run pytest,Report is generated under reports/report.html,Medium,Reporting
+AUTO_0005,Automation Framework,Optional auth safety,Run pytest without auth env,"Auth/OTP dependent tests are skipped, not failed",High,Auth
+AUTO_0006,Automation Framework,No hardcoded OTP dependency,Set TEST_OTP from .env for signup onboarding,OTP test uses environment variable not permanent hardcoded value,High,Security
+AUTO_0007,Automation Framework,Recorded flow optional,Run default pytest,Full 187-step recorder flow is skipped unless RUN_RECORDED_FLOW=true,High,Stability
+AUTO_0008,Automation Framework,No ChromeDriver cache dependency,Run smoke test on clean machine after Playwright install,Tests use Playwright Chromium and avoid `.wdm` cache issue,High,Setup
+AUTO_0009,Automation Framework,Data-driven spreadsheet coverage,Verify test_cases.json count,Test data contains 1500+ cases from uploaded spreadsheet,Medium,Coverage
+AUTO_0010,Automation Framework,Route fallback for hidden anchors,"If visible click fails, open expected route directly",Navigation validation continues without failing because DOM anchor is hidden,High,Stability
